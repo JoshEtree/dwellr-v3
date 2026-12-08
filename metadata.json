@@ -1,0 +1,6 @@
+{
+  "name": "Dwellr",
+  "description": "Off-campus student hostel discovery and booking for GCTU students around Tesano, Alajo, Abeka, and Lapaz in Accra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

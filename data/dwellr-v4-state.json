@@ -1,0 +1,452 @@
+{
+  "appName": "Dwellr.v4",
+  "exportedAt": "2026-12-08T23:33:50.792Z",
+  "state": {
+    "version": 3,
+    "hostels": [
+      {
+        "id": "h-tesano-crest",
+        "name": "Tesano Crest Residence",
+        "area": "Tesano",
+        "address": "14 Police Depot Rd, Tesano, Accra",
+        "landmark": "Opposite Tesano Police Training School Gate",
+        "walkMinutesToGctu": 6,
+        "lat": 5.5988,
+        "lng": -0.2254,
+        "managerName": "Kwame Boateng",
+        "managerPhone": "024 418 9204",
+        "description": "Quiet three-storey student block a short walk from GCTU main gate. Gated courtyard, 24/7 borehole backup, and a dedicated quiet reading lounge on the ground floor.",
+        "utilitiesIncluded": [
+          "Borehole & GWCL water included",
+          "Refuse collection & compound cleaning",
+          "Shared fiber Wi-Fi in study lounge",
+          "Individual ECG prepaid meter per room"
+        ],
+        "rules": [
+          "No agency fees — book directly with hostel management",
+          "Quiet hours from 10:30 PM on weeknights",
+          "Visitors sign in at security post (curfew 9:30 PM)"
+        ],
+        "photoIds": [],
+        "defaultPhotos": [
+          "/src/assets/images/hostel_tesano_exterior_1796768644407.jpg",
+          "/src/assets/images/hostel_tesano_study_1796768645028.jpg",
+          "/src/assets/images/hostel_alajo_room_1796768644430.jpg"
+        ],
+        "verified": true,
+        "freshnessUpdatedAt": 1796754489321,
+        "agreement": {
+          "platformFeePct": 5,
+          "paystackFeePct": 1.95,
+          "paystackFeeBearer": "hostel",
+          "subaccountCode": "ACCT_tesanocrest01"
+        }
+      },
+      {
+        "id": "h-alajo-haven",
+        "name": "Alajo Junction Lodge",
+        "area": "Alajo",
+        "address": "7 Nsawam Link, Alajo, Accra",
+        "landmark": "2 mins off Alajo Overhead Junction",
+        "walkMinutesToGctu": 11,
+        "lat": 5.5951,
+        "lng": -0.2149,
+        "managerName": "Abena Mensah",
+        "managerPhone": "055 729 3108",
+        "description": "Airy, freshly repainted student rooms with wide louvered windows, ceiling fans, and easy trotro access to Circle and GCTU Tesano campus.",
+        "utilitiesIncluded": [
+          "Water & sanitation included in annual fee",
+          "Night security guard on site",
+          "Shared kitchenettes on each floor",
+          "ECG prepaid shared by room"
+        ],
+        "rules": [
+          "Direct management booking — zero middlemen",
+          "Refundable caution deposit returned at end of academic year",
+          "No indoor cooking in bedrooms (use floor kitchenettes)"
+        ],
+        "photoIds": [],
+        "defaultPhotos": [
+          "/src/assets/images/hostel_alajo_room_1796768644430.jpg",
+          "/src/assets/images/hostel_tesano_study_1796768645028.jpg"
+        ],
+        "verified": true,
+        "freshnessUpdatedAt": 1796682489321,
+        "agreement": {
+          "platformFeePct": 5,
+          "paystackFeePct": 1.95,
+          "paystackFeeBearer": "hostel",
+          "subaccountCode": ""
+        }
+      },
+      {
+        "id": "h-abeka-plaza",
+        "name": "Abeka Scholars Court",
+        "area": "Abeka",
+        "address": "22 Palace Street, Abeka, Accra",
+        "landmark": "Behind Abeka Post Office",
+        "walkMinutesToGctu": 14,
+        "lat": 5.5924,
+        "lng": -0.2332,
+        "managerName": "Nii Armah Tagoe",
+        "managerPhone": "020 834 5519",
+        "description": "Clean, practical off-campus rooms built for focused semester living. Offers private 1-in-a-room studios as well as budget-friendly 4-in-a-room bays with individual lockers.",
+        "utilitiesIncluded": [
+          "Polytank + Ghana Water supply included",
+          "Compound lighting & CCTV on corridors",
+          "Individual lockable steel wardrobes",
+          "ECG prepaid meter per room"
+        ],
+        "rules": [
+          "Academic year tenancy (2 semesters)",
+          "No unannounced extra charges after confirmation",
+          "Subletting beds is not permitted"
+        ],
+        "photoIds": [],
+        "defaultPhotos": [
+          "/src/assets/images/hostel_abeka_single_1796768644496.jpg",
+          "/src/assets/images/hostel_abeka_4bed_1796768644918.jpg"
+        ],
+        "verified": true,
+        "freshnessUpdatedAt": 1796596089321,
+        "agreement": {
+          "platformFeePct": 4.5,
+          "paystackFeePct": 1.95,
+          "paystackFeeBearer": "hostel",
+          "subaccountCode": "ACCT_abekacourt09"
+        }
+      },
+      {
+        "id": "h-lapaz-terrace",
+        "name": "Lapaz Timber Terrace",
+        "area": "Lapaz",
+        "address": "9 George Walker Bush Hwy Slip Rd, Lapaz",
+        "landmark": "Near Lapaz Total Station & Abrantie Spot",
+        "walkMinutesToGctu": 17,
+        "lat": 5.6056,
+        "lng": -0.2447,
+        "managerName": "Esi Quaye",
+        "managerPhone": "027 612 8840",
+        "description": "Contemporary concrete-and-timber student residence with shaded balconies, reliable water storage, and a quick single trotro hop straight to GCTU Tesano.",
+        "utilitiesIncluded": [
+          "24/7 twin-tank water backup included",
+          "24-hour manned security gate",
+          "Bi-weekly common corridor cleaning",
+          "Separate room prepaid electricity"
+        ],
+        "rules": [
+          "No agent commission — pay exact listed total",
+          "48-hour bed hold starts once manager confirms your request",
+          "Valid GCTU admission letter or student ID verified at check-in"
+        ],
+        "photoIds": [],
+        "defaultPhotos": [
+          "/src/assets/images/hostel_lapaz_courtyard_1796768644680.jpg",
+          "/src/assets/images/hostel_abeka_4bed_1796768644918.jpg"
+        ],
+        "verified": true,
+        "freshnessUpdatedAt": 1796336889321,
+        "agreement": {
+          "platformFeePct": 5,
+          "paystackFeePct": 1.95,
+          "paystackFeeBearer": "platform",
+          "subaccountCode": ""
+        }
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r-tesano-2",
+        "hostelId": "h-tesano-crest",
+        "label": "2-in-a-room En-suite",
+        "occupancy": 2,
+        "annualRentGhs": 5200,
+        "cautionDepositGhs": 300,
+        "totalBeds": 16,
+        "availableBeds": 5,
+        "genderPolicy": "Mixed",
+        "ensuite": true,
+        "amenities": [
+          "Private washroom",
+          "Study desk & chair",
+          "Wardrobe",
+          "Ceiling fan"
+        ],
+        "updatedAt": 1796754489321
+      },
+      {
+        "id": "r-tesano-1",
+        "hostelId": "h-tesano-crest",
+        "label": "1-in-a-room Executive",
+        "occupancy": 1,
+        "annualRentGhs": 8200,
+        "cautionDepositGhs": 400,
+        "totalBeds": 6,
+        "availableBeds": 2,
+        "genderPolicy": "Mixed",
+        "ensuite": true,
+        "amenities": [
+          "Private washroom",
+          "A/C ready",
+          "Study desk",
+          "Mini-fridge space"
+        ],
+        "updatedAt": 1796754489321
+      },
+      {
+        "id": "r-tesano-4",
+        "hostelId": "h-tesano-crest",
+        "label": "4-in-a-room Standard",
+        "occupancy": 4,
+        "annualRentGhs": 3400,
+        "cautionDepositGhs": 200,
+        "totalBeds": 24,
+        "availableBeds": 6,
+        "genderPolicy": "Female only",
+        "ensuite": false,
+        "amenities": [
+          "Shared bath (2 rooms)",
+          "Steel locker",
+          "Reading lamp",
+          "Ceiling fan"
+        ],
+        "updatedAt": 1796682489321
+      },
+      {
+        "id": "r-alajo-2",
+        "hostelId": "h-alajo-haven",
+        "label": "2-in-a-room Classic",
+        "occupancy": 2,
+        "annualRentGhs": 4400,
+        "cautionDepositGhs": 200,
+        "totalBeds": 14,
+        "availableBeds": 4,
+        "genderPolicy": "Mixed",
+        "ensuite": true,
+        "amenities": [
+          "En-suite bath",
+          "2 wooden beds",
+          "2 study tables",
+          "Cross-ventilation"
+        ],
+        "updatedAt": 1796682489321
+      },
+      {
+        "id": "r-alajo-3",
+        "hostelId": "h-alajo-haven",
+        "label": "3-in-a-room Corner",
+        "occupancy": 3,
+        "annualRentGhs": 3600,
+        "cautionDepositGhs": 0,
+        "totalBeds": 12,
+        "availableBeds": 3,
+        "genderPolicy": "Male only",
+        "ensuite": false,
+        "amenities": [
+          "Shared bath",
+          "Individual wardrobe",
+          "Study table",
+          "Mosquito netting"
+        ],
+        "updatedAt": 1796596089321
+      },
+      {
+        "id": "r-abeka-1",
+        "hostelId": "h-abeka-plaza",
+        "label": "1-in-a-room Studio",
+        "occupancy": 1,
+        "annualRentGhs": 6900,
+        "cautionDepositGhs": 300,
+        "totalBeds": 8,
+        "availableBeds": 2,
+        "genderPolicy": "Mixed",
+        "ensuite": true,
+        "amenities": [
+          "Private bath",
+          "Kitchenette sink",
+          "Built-in closet",
+          "Study desk"
+        ],
+        "updatedAt": 1796596089321
+      },
+      {
+        "id": "r-abeka-2",
+        "hostelId": "h-abeka-plaza",
+        "label": "2-in-a-room Study Bay",
+        "occupancy": 2,
+        "annualRentGhs": 4100,
+        "cautionDepositGhs": 200,
+        "totalBeds": 12,
+        "availableBeds": 3,
+        "genderPolicy": "Female only",
+        "ensuite": true,
+        "amenities": [
+          "Private bath",
+          "Twin desks",
+          "Lockable drawers",
+          "Balcony access"
+        ],
+        "updatedAt": 1796509689321
+      },
+      {
+        "id": "r-abeka-4",
+        "hostelId": "h-abeka-plaza",
+        "label": "4-in-a-room Economy",
+        "occupancy": 4,
+        "annualRentGhs": 2800,
+        "cautionDepositGhs": 0,
+        "totalBeds": 20,
+        "availableBeds": 7,
+        "genderPolicy": "Mixed",
+        "ensuite": false,
+        "amenities": [
+          "Bunk beds",
+          "Individual steel lockers",
+          "Shared study table",
+          "Ceiling fan"
+        ],
+        "updatedAt": 1796596089321
+      },
+      {
+        "id": "r-lapaz-2",
+        "hostelId": "h-lapaz-terrace",
+        "label": "2-in-a-room Balcony",
+        "occupancy": 2,
+        "annualRentGhs": 4700,
+        "cautionDepositGhs": 250,
+        "totalBeds": 10,
+        "availableBeds": 3,
+        "genderPolicy": "Mixed",
+        "ensuite": true,
+        "amenities": [
+          "En-suite bath",
+          "Shaded balcony",
+          "Twin study desks",
+          "Wardrobe"
+        ],
+        "updatedAt": 1796336889321
+      },
+      {
+        "id": "r-lapaz-3",
+        "hostelId": "h-lapaz-terrace",
+        "label": "3-in-a-room Standard",
+        "occupancy": 3,
+        "annualRentGhs": 3750,
+        "cautionDepositGhs": 200,
+        "totalBeds": 15,
+        "availableBeds": 4,
+        "genderPolicy": "Male only",
+        "ensuite": true,
+        "amenities": [
+          "En-suite bath",
+          "Individual lockers",
+          "Study bench",
+          "Ceiling fan"
+        ],
+        "updatedAt": 1796336889321
+      }
+    ],
+    "savedIds": [
+      "h-tesano-crest",
+      "h-alajo-haven"
+    ],
+    "requests": [
+      {
+        "id": "req-seed-1",
+        "reference": "DWLR-7K4M9",
+        "hostelId": "h-tesano-crest",
+        "roomId": "r-tesano-2",
+        "studentName": "Kofi Asante",
+        "studentPhone": "054 312 8891",
+        "studentEmail": "kofi.asante@gctu.edu.gh",
+        "gctuId": "04231982",
+        "moveInNote": "Arriving first week of semester, prefer lower floor if available.",
+        "createdAt": 1796718489321,
+        "status": "confirmed",
+        "confirmedAt": 1796747289321,
+        "holdExpiresAt": 1796920089321,
+        "assignedRoomNumber": "Room B-204",
+        "terms": {
+          "lockedAt": 1796747289321,
+          "roomLabel": "2-in-a-room En-suite",
+          "occupancy": 2,
+          "annualRentGhs": 5200,
+          "cautionDepositGhs": 300,
+          "totalGhs": 5500,
+          "agreement": {
+            "platformFeePct": 5,
+            "paystackFeePct": 1.95,
+            "paystackFeeBearer": "hostel",
+            "subaccountCode": "ACCT_tesanocrest01"
+          },
+          "split": {
+            "totalPesewas": 550000,
+            "paystackFeePesewas": 10725,
+            "platformNetPesewas": 27500,
+            "hostelNetPesewas": 511775
+          }
+        }
+      },
+      {
+        "id": "req-seed-2",
+        "reference": "DWLR-3P8W2",
+        "hostelId": "h-abeka-plaza",
+        "roomId": "r-abeka-4",
+        "studentName": "Akua Darko",
+        "studentPhone": "024 991 4021",
+        "studentEmail": "akua.darko@gctu.edu.gh",
+        "gctuId": "04240715",
+        "moveInNote": "Checking in with a course mate.",
+        "createdAt": 1796761689321,
+        "status": "pending"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-seed-1",
+        "hostelId": "h-tesano-crest",
+        "authorName": "Nana Yaw Boateng",
+        "roomType": "2-in-a-room En-suite",
+        "rating": 5,
+        "comment": "About a 6-minute walk to GCTU main gate. Borehole water runs even when GWCL is off, and the ground-floor reading lounge saved me during midterms.",
+        "createdAt": 1796510931199
+      },
+      {
+        "id": "rev-seed-2",
+        "hostelId": "h-tesano-crest",
+        "authorName": "Efua Mensah",
+        "roomType": "4-in-a-room Standard",
+        "rating": 4,
+        "comment": "Very quiet compound after 10 PM and no surprise charges after booking. Security at the gate is polite and attentive.",
+        "createdAt": 1796078931199
+      },
+      {
+        "id": "rev-seed-3",
+        "hostelId": "h-alajo-haven",
+        "authorName": "Samuel Osei",
+        "roomType": "2-in-a-room Classic",
+        "rating": 5,
+        "comment": "Wide louvered windows keep the room cool even in the afternoon, and catching a trotro at Alajo junction to campus takes just a few minutes.",
+        "createdAt": 1796338131199
+      },
+      {
+        "id": "rev-seed-4",
+        "hostelId": "h-abeka-plaza",
+        "authorName": "Priscilla Adjei",
+        "roomType": "2-in-a-room Study Bay",
+        "rating": 4,
+        "comment": "Lockable wardrobes and twin desks are sturdy. Paid the exact listed GH₵ total directly to management with zero agent fee.",
+        "createdAt": 1796251731199
+      },
+      {
+        "id": "rev-seed-5",
+        "hostelId": "h-lapaz-terrace",
+        "authorName": "Daniel Tetteh",
+        "roomType": "2-in-a-room Balcony",
+        "rating": 5,
+        "comment": "Clean tiled corridors, reliable twin-tank water backup, and shaded balconies for evening breeze after lectures.",
+        "createdAt": 1796424531199
+      }
+    ]
+  }
+}
