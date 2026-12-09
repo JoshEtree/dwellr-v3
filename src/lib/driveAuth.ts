@@ -1,17 +1,30 @@
-import { getApp, getApps, initializeApp } from "firebase/app";
+import { initializeApp, getApps, getApp, type FirebaseApp } from "firebase/app";
 import {
   getAuth,
   GoogleAuthProvider,
   onAuthStateChanged,
   signInWithPopup,
+  signOut,
+  type Auth,
   type User,
 } from "firebase/auth";
 import firebaseConfig from "../../firebase-applet-config.json";
 
 export const SCOPES = ["https://www.googleapis.com/auth/drive.file"] as const;
 
-const app = getApps().length > 0 ? getApp() : initializeApp(firebaseConfig);
-const auth = getAuth(app);
+const hasValidConfig = Boolean(
+  firebaseConfig &&
+    typeof (firebaseConfig as { apiKey?: unknown }).apiKey === "string" &&
+    (firebaseConfig as { apiKey: string }).apiKey.trim().length > 0
+);
+
+const app: FirebaseApp | null = hasValidConfig
+  ? getApps().length > 0
+    ? getApp()
+    : initializeApp(firebaseConfig)
+  : null;
+
+const auth: Auth | null = app ? getAuth(app) : null;
 
 const provider = new GoogleAuthProvider();
 for (const scope of SCOPES) {
@@ -27,6 +40,11 @@ export function initAuth(
   onAuthSuccess?: (user: User, token: string) => void,
   onAuthFailure?: (user: User | null) => void
 ) {
+  if (!auth) {
+    onAuthFailure?.(null);
+    return () => {};
+  }
+
   return onAuthStateChanged(auth, (user) => {
     if (user) {
       if (cachedAccessToken) {
@@ -43,6 +61,10 @@ export function initAuth(
 }
 
 export async function googleSignIn(): Promise<{ user: User; accessToken: string }> {
+  if (!auth) {
+    throw new Error("Google Drive sign-in is not configured in this preview.");
+  }
+
   isSigningIn = true;
   try {
     const result = await signInWithPopup(auth, provider);
@@ -62,10 +84,12 @@ export function getAccessToken(): string | null {
 }
 
 export function getCurrentAuthUser(): User | null {
-  return auth.currentUser;
+  return auth ? auth.currentUser : null;
 }
 
 export async function logout(): Promise<void> {
-  await auth.signOut();
+  if (auth) {
+    await signOut(auth);
+  }
   cachedAccessToken = null;
 }
