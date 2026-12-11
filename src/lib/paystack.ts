@@ -63,7 +63,7 @@ export function buildPaystackOptions(
     email: request.studentEmail,
     amount: split.totalPesewas,
     currency: "GHS",
-    ref: request.reference,
+    ref: `${request.reference}-${Date.now()}`,
     metadata: {
       bookingReference: request.reference,
       hostelId: hostel.id,
