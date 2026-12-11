@@ -180,24 +180,6 @@ export function Explore({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          {onOpenDriveExport && (
-            <button
-              type="button"
-              onClick={onOpenDriveExport}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-brand px-3.5 py-2 text-xs font-medium whitespace-nowrap shrink-0 text-white transition-colors hover:bg-blue-700 cursor-pointer"
-            >
-              <UploadCloud className="h-4 w-4" />
-              <span>Save to Drive</span>
-            </button>
-          )}
-          <a
-            href="/Dwellr.v4.zip"
-            download="Dwellr.v4.zip"
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-stone-200 bg-white px-3.5 py-2 text-xs font-medium whitespace-nowrap shrink-0 text-stone-700 transition-colors hover:bg-stone-50"
-          >
-            <Download className="h-4 w-4 text-brand" />
-            <span>Dwellr.v4.zip</span>
-          </a>
           <button
             type="button"
             onClick={() => setShowMap((v) => !v)}
