@@ -198,8 +198,13 @@ export function Requests({ onSeeSimilar, onGoExplore, onToast }: RequestsProps) 
                       {req.terms?.roomLabel ?? room?.label ?? "Room"} ·{" "}
                       {occupancyLabel(req.terms?.occupancy ?? room?.occupancy ?? 2)} ·{" "}
                       {hostel?.area ?? "Accra"}
-                      {req.assignedRoomNumber ? ` · Assigned ${req.assignedRoomNumber}` : ""}
-                    </p>
+              </p>
+              {req.assignedRoomNumber && (
+                <div className="mt-2 inline-flex items-center gap-1.5 rounded-lg border border-blue-200 bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-900">
+                  <span className="h-2 w-2 rounded-full bg-blue-600" />
+                  <span>Assigned Room: {req.assignedRoomNumber}</span>
+                </div>
+              )}
                   </div>
 
                   <div className="text-right tabular-nums">
